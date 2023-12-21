@@ -1,41 +1,41 @@
-# Workshelf - Plataforma de Préstamo de Libros
+# Workshelf - Book Lending Platform
 
-## Introducción
+## Introduction
 
-En respuesta al creciente interés por la lectura entre los colaboradores de T-Systems en los últimos meses, se ha creado la plataforma web "Workshelf". Esta aplicación tiene como objetivo facilitar el préstamo e intercambio de libros entre los empleados para fomentar el hábito de la lectura. Workshelf permite a los usuarios registrar, intercambiar y reservar libros, así como dejar valoraciones y comentarios sobre las obras.
+In response to the growing interest in reading among T-Systems collaborators, the web platform "Workshelf" has been created. This application aims to facilitate book lending and exchange among employees to encourage a reading habit. Workshelf allows users to register, exchange, and reserve books, as well as leave ratings and comments on works.
 
-## Tecnologías Utilizadas
+## Technologies Used
 
 ### Backend (Spring Framework)
 
-- Lenguaje de Programación: Java 17
-- Framework: Spring Framework 3.0.6
-- Gestor de Dependencias: Maven 4.0.0
-- Base de Datos: MySQL 8.1
-- Dependencias: (entre otras)
-  - spring-boot-starter-data-jpa
-  - spring-boot-starter-security
-  - spring-boot-starter-web
-  - spring-boot-devtools
-  - spring-boot-starter-tomcat
-  - spring-boot-starter-test
-  - spring-security-test
-  - springdoc-openapi-starter-webmvc-ui
-  - jwt-api, jwt-impl, jwt-jackson
-  - json, mysql-connector-j, lombok, hibernate-validator
+- **Programming Language:** Java 17
+- **Framework:** Spring Framework 3.0.6
+- **Dependency Manager:** Maven 4.0.0
+- **Database:** MySQL 8.1
+- **Dependencies:** (among others)
+  - `spring-boot-starter-data-jpa`
+  - `spring-boot-starter-security`
+  - `spring-boot-starter-web`
+  - `spring-boot-devtools`
+  - `spring-boot-starter-tomcat`
+  - `spring-boot-starter-test`
+  - `spring-security-test`
+  - `springdoc-openapi-starter-webmvc-ui`
+  - `jwt-api`, `jwt-impl`, `jwt-jackson`
+  - `json`, `mysql-connector-j`, `lombok`, `hibernate-validator`
 
 ### Frontend (Angular)
 
-- Framework: Angular 17
-- Gestión de Dependencias: npm
-- Estilo y Maquetación: CSS, HTML, Bootstrap
+- **Framework:** Angular 17
+- **Dependency Management:** npm
+- **Styling and Layout:** CSS, HTML, Bootstrap
 
 ### Deploy
 
-- Backend: Railway
-- Frontend: AWS Amplify
+- **Backend:** Railway
+- **Frontend:** AWS Amplify
 
-### Integración Continua/Despliegue Continuo
+### Continuous Integration/Continuous Deployment
 
 - Heroku
 
@@ -44,42 +44,42 @@ En respuesta al creciente interés por la lectura entre los colaboradores de T-S
 - Eclipse
 - Visual Studio Code
 
-### Repositorio
+### Repository
 
 - GitHub
 
-## Funcionalidades
+## Features
 
-1. **Usuarios no registrados:** Pueden buscar libros, visualizar el listado de libros y ver el detalle de cada libro. También pueden registrarse en la aplicación.
+1. **Unregistered Users:** Can search for books, view the list of books, and see details of each book. They can also register in the application.
 
-2. **Usuarios registrados (USER_ROLE):** Tienen acceso completo a la aplicación, incluyendo CRUD de su perfil, búsqueda de libros y usuarios, reserva de libros, valoración y comentario de libros reservados, y CRUD de sus propios libros.
+2. **Registered Users (USER_ROLE):** Have full access to the application, including CRUD of their profile, searching for books and users, book reservations, rating and commenting on reserved books, and CRUD of their own books.
 
-3. **Administradores (ADMIN_ROLE):** Además de las funciones de los usuarios registrados, los administradores pueden modificar y eliminar todos los libros, así como gestionar la eliminación de comentarios y usuarios.
+3. **Administrators (ADMIN_ROLE):** In addition to the functions of registered users, administrators can modify and delete all books, as well as manage the deletion of comments and users.
 
-## Enlaces del Proyecto
+## Project Links
 
-- **Repositorio Frontend:**
+- **Frontend Repository:**
   [GitHub - Workshelf Frontend](https://github.com/sergial273/WorkshelfFrontend/)
 
-- **Repositorio Backend:**
+- **Backend Repository:**
   [GitHub - BackendWorkshelf](https://github.com/codePelli/BackendWorkshelf)
 
-## Base de Datos
+## Database
 
-La base de datos MySQL de "Workshelf" es esencial para la gestión de la información relacionada con los libros, usuarios, editoriales, valoraciones y reservas.
+The MySQL database of "Workshelf" is essential for managing information related to books, users, editorials, ratings, and reservations.
 
-- Base de Datos: [MySQL Workshelf](mysql://root:b2E1bE1B5a223B14H55AG5ba4BBFgFBd@mysql.railway.internal:3306/railway)
+- **Database:** [MySQL Workshelf](mysql://root:b2E1bE1B5a223B14H55AG5ba4BBFgFBd@mysql.railway.internal:3306/railway)
 
-## Modelo de Datos
+## Data Model
 
-El modelo de datos define la estructura de la aplicación, organizando la información en tablas como Editoriales, Users, Books, Ratings y Reservations. Estas tablas están interrelacionadas para capturar eficientemente la información clave.
+The data model defines the structure of the application, organizing information into tables such as Editorials, Users, Books, Ratings, and Reservations. These tables are interrelated to efficiently capture key information.
 
-## Gestión de Reservas y Devoluciones
+## Reservation and Return Management
 
-La gestión de reservas y devoluciones permite a los usuarios registrados reservar libros, con detalles como la duración de la reserva y la posibilidad de marcar libros como "recuperados" una vez devueltos.
+The reservation and return management allows registered users to reserve books, with details such as reservation duration and the ability to mark books as "recovered" once returned.
 
-## Gestión de Usuarios y Roles
+## User and Role Management
 
-La aplicación tiene tres roles de usuario: Usuario no registrado, Usuario registrado (USER_ROLE) y Administrador (ADMIN_ROLE). Cada rol tiene funciones específicas para garantizar una experiencia personalizada y segura.
+The application has three user roles: Unregistered User, Registered User (USER_ROLE), and Administrator (ADMIN_ROLE). Each role has specific functions to ensure a personalized and secure experience.
 
-Para obtener información detallada sobre las funcionalidades y roles de cada usuario, consulte la sección correspondiente en la documentación completa del proyecto.
+For detailed information on functionalities and roles for each user, refer to the corresponding section in the project's full documentation.
