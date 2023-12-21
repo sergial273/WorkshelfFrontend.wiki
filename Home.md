@@ -40,7 +40,7 @@ Visual Studio Code
 Repositorio
 GitHub
 
-**## Funcionalidades**
+##** Funcionalidades**
 
 **Usuarios no registrados:** Pueden buscar libros, visualizar el listado de libros y ver el detalle de cada libro. También pueden registrarse en la aplicación.
 
